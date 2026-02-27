@@ -47,6 +47,7 @@
 				this.direction = this.direction === 'asc' ? 'desc' : 'asc';
 			else
 				this.direction = direction;
+			this.$th = th;
 
 			direction = this.direction == 'asc' ? 1 : -1;
 
